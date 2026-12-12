@@ -173,9 +173,9 @@ public:
         
         // The best chain should have at least this much work.
 
-         consensus.nMinimumChainWork = uint256S("0x00000000000000000000000000000000000000000000000000008db26219b009");  // LightningCashr: block 5472830
+         consensus.nMinimumChainWork = uint256S("0x0000000000000000000000000000000000000000000000000000af109cd9897a");  // LightningCashr: block 5472830
         // By default assume that the signatures in ancestors of this block are valid.
-        consensus.defaultAssumeValid = uint256S("0x090200eb68d00cd1ad990c2a7ddca7d567a2402fb909e99d304d5cf333ab5bdf"); // LightningCashr :  block 5472830
+        consensus.defaultAssumeValid = uint256S("0xbe230fc54fbcbc2d28a1fa2300b836987ec211f9c51b99be5db68e8257d34eeb"); // LightningCashr :  block 9471069
 
 
 
@@ -228,6 +228,7 @@ public:
                {  3657000, uint256S("0x966f34fec23d771d6a0793396650e64fb1f991c06fbfa046c5928d50884f409b")},
                {  5362791, uint256S("0x9e881790e1bb01f8f43fc8f3c49f1ca2f257ddf9f7042800aaa512e475727528")},
                {  5472830, uint256S("0x090200eb68d00cd1ad990c2a7ddca7d567a2402fb909e99d304d5cf333ab5bdf")},
+               {  9471069, uint256S("0xbe230fc54fbcbc2d28a1fa2300b836987ec211f9c51b99be5db68e8257d34eeb")},
             }
         };
 
